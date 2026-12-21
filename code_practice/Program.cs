@@ -14,7 +14,7 @@ class Program
     //    String input = Console.ReadLine();
 
     //    //Check if user typed something
-    //    if(string.IsNullOrWhiteSpace(input))
+    //    if (string.IsNullOrWhiteSpace(input))
     //    {
     //        Console.WriteLine("You did not type anything.");
     //        Console.ReadLine();
@@ -27,9 +27,9 @@ class Program
 
 
     //    //Convert string to numbers
-    //    foreach(string part in parts)
+    //    foreach (string part in parts)
     //    {
-    //        if(int.TryParse(part, out int num))
+    //        if (int.TryParse(part, out int num))
     //        {
     //            numbers.Add(num);
     //        }
@@ -39,7 +39,7 @@ class Program
     //        }
     //    }
 
-    //    if(numbers.Count == 0)
+    //    if (numbers.Count == 0)
     //    {
     //        Console.WriteLine("No valid numbers found.");
     //        Console.ReadLine();
@@ -55,7 +55,7 @@ class Program
     //    Console.WriteLine("No duplicates:" + string.Join(", ", noDuplicates));
     //    Console.WriteLine($"Removed {numbers.Count - noDuplicates.Count} duplicate(s)");
     //    Console.ReadLine();
-        
+
     //}
 
     //static void Main()
@@ -95,28 +95,9 @@ class Program
     //    }
     //}
 
-    //static bool IsPrime(int n)
-    //{
-    //    if (n <= 1)
-    //        return false;
+   
 
-    //    if (n <= 3)
-    //        return true;
-
-    //    if (n % 2 == 0 || n % 3 == 0)
-    //        return false;
-
-    //    //Check from 5 to square root of n
-
-    //    for(int i = 5; i <= Math.Sqrt(n); i+= 6)
-    //    {
-    //        if (n % 1 == 0 || n % (i + 2) == 0)
-    //            return false;
-    //    }
-
-
-    //    return true;
-    //}
+    //TICKET CHECKER V1
 
     static void Main()
     {
